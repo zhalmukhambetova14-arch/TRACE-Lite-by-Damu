@@ -2,7 +2,7 @@ set_page_config(page_title="TraceLite", layout="wide")
 st.markdown("<h1 style=‘color:#c1121f’>TraceLite</h1>", unsafe_allow_html=True)
 st.caption("Follow the money, reveal the network, protect the people.")
 st.info(ETHICS)
-file = st.file_uploader(“Загрузить файл с транзакциями (CSV)”, type="csv")
+file = st.file_uploader("Загрузить файл с транзакциями (CSV)", type="csv")
 if not file:
     st.stop()
 try:
