@@ -1,2 +1,9 @@
-# TRACE-Lite-by-Damu
-TRACE-Lite-система анализа финансовых транзакций, которая выявляет возможные признаки подозрительной активности с помощью Risk Score. Показывает причины риска, обнаруживает необычные переводы и связанные операции. Помогает пользователю определить транзакции, требующие дополнительной проверки.
+# TraceLite
+Follow the money, reveal the network, protect the people.
+
+Помощник банковского аналитика: находит подозрительные операции, объясняет оценку и показывает связи счетов. Решение принимает человек.
+
+Запуск: pip install -r requirements.txt, затем streamlit run app.py
+
+Колонки CSV: transaction_id, timestamp, sender, receiver, amount.
+По желанию: user_id, sender_age_days, receiver_age_days.
